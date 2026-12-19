@@ -1,4 +1,4 @@
-User-agent: *
+﻿User-agent: *
 Allow: /
 
-Sitemap: https://air-launcher.netlify.app/sitemap.xml
+Sitemap: https://mirongrinin-arch.github.io/air-launcher/sitemap.xml
