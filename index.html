@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Air — лаунчер для Android в стиле iPhone · скачать APK 12.0.3</title>
+<meta name="description" content="Air 12.0.3 — бесплатный лаунчер для Android в стиле iPhone: 8 стилей значков, 35 настроек, 14 обоев, Пункт управления и автозапуск. APK 245 КБ, без root и рекламы.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#05070f">
+<link rel="canonical" href="https://air-launcher.netlify.app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Air">
+<meta property="og:title" content="Air — лаунчер для Android в стиле iPhone">
+<meta property="og:description" content="8 стилей значков, 35 настроек, 14 обоев. APK 245 КБ — без root, рекламы и подписок.">
+<meta property="og:url" content="https://air-launcher.netlify.app/">
+<meta property="og:image" content="https://air-launcher.netlify.app/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Air — лаунчер для Android в стиле iPhone">
+<meta name="twitter:description" content="8 стилей значков, 35 настроек, 14 обоев. APK 245 КБ — без root и рекламы.">
+<meta name="twitter:image" content="https://air-launcher.netlify.app/img/og.jpg">
+<link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#top">К содержимому</a>
+<canvas id="stars" aria-hidden="true"></canvas>
+<div class="aurora-bg" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i></div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="Air — наверх"><span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Air</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Разделы страницы">
+      <a href="#features">Возможности</a>
+      <a href="#styles">Стили</a>
+      <a href="#screens">Скриншоты</a>
+      <a href="#download">Скачать</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <div class="nav-right">
+      <a class="btn btn-primary btn-sm nav-cta" href="downloads/air-launcher.apk" download>Скачать APK</a>
+      <button class="nav-burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="kicker reveal"><span class="dot"></span>Версия 12.0.3 · 19 декабря 2026</p>
+      <h1 class="reveal" style="--d:.05s">Твой Android —<br><span class="grad">как iPhone.</span></h1>
+      <p class="lead reveal" style="--d:.12s">Air — лёгкий лаунчер в стиле iOS: сетка и док, папки и библиотека, Пункт управления, 8 стилей значков и 35 настроек. Один APK на 245 КБ. Без root, рекламы и подписок.</p>
+      <div class="hero-actions reveal" style="--d:.18s">
+        <a class="btn btn-primary btn-lg" href="downloads/air-launcher.apk" download>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+          Скачать APK · 245 КБ
+        </a>
+        <a class="btn btn-ghost btn-lg" href="#features">Что внутри</a>
+      </div>
+      <ul class="hero-stats reveal" style="--d:.24s">
+        <li><b><span data-count="35">35</span></b><span>настроек</span></li>
+        <li><b><span data-count="8">8</span></b><span>стилей значков</span></li>
+        <li><b><span data-count="14">14</span></b><span>обоев</span></li>
+        <li><b>245 КБ</b><span>вес APK</span></li>
+      </ul>
+    </div>
+
+    <div class="hero-stage reveal" id="stage" style="--d:.15s">
+      <div class="stage-glow" aria-hidden="true"></div>
+      <div class="phone">
+        <div class="phone-screen">
+          <img class="shot is-on" src="img/aurora.jpg" width="600" height="1300" alt="Домашний экран Air в стиле «Аврора»: четыре колонки значков, док и обои">
+          <img class="shot" src="img/icon-picker.jpg" width="600" height="1300" alt="Меню «Иконка приложения» с пятью вариантами иконки Air" loading="lazy">
+          <img class="shot" src="img/control-center.jpg" width="600" height="1300" alt="Пункт управления Air: плитки и ползунки" loading="lazy">
+          <img class="shot" src="img/wallpapers-picker.jpg" width="600" height="1300" alt="Окно выбора обоев Air: четырнадцать обоев и своё фото" loading="lazy">
+        </div>
+        <span class="phone-island" aria-hidden="true"></span>
+      </div>
+      <span class="chip chip-a" aria-hidden="true"><span class="chip-ico mint"></span>8 стилей значков</span>
+      <span class="chip chip-b" aria-hidden="true"><span class="chip-ico violet"></span>5 иконок Air</span>
+      <span class="chip chip-c" aria-hidden="true"><span class="chip-ico gold"></span>35 настроек</span>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-group">
+        <span>35 настроек</span><i>✦</i><span>8 стилей значков</span><i>✦</i><span>14 обоев</span><i>✦</i><span>5 иконок приложения</span><i>✦</i><span>3 формы значков</span><i>✦</i><span>5 размеров</span><i>✦</i><span>Пункт управления</span><i>✦</i><span>Центр уведомлений</span><i>✦</i><span>без root</span><i>✦</i><span>без рекламы</span><i>✦</i>
+      </div>
+      <div class="marquee-group">
+        <span>35 настроек</span><i>✦</i><span>8 стилей значков</span><i>✦</i><span>14 обоев</span><i>✦</i><span>5 иконок приложения</span><i>✦</i><span>3 формы значков</span><i>✦</i><span>5 размеров</span><i>✦</i><span>Пункт управления</span><i>✦</i><span>Центр уведомлений</span><i>✦</i><span>без root</span><i>✦</i><span>без рекламы</span><i>✦</i>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="features">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Что внутри</span>
+      <h2>Всё, чтобы Android стал домашним</h2>
+      <p>Air — обычное приложение, которое становится рабочим столом. Без системных прав, прошивок и лишнего веса.</p>
+    </div>
+    <div class="bento">
+      <article class="fcard c3 reveal">
+        <div class="ico" style="color:var(--mint)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7" cy="7" r="3.4"/><circle cx="17" cy="7" r="3.4"/><circle cx="7" cy="17" r="3.4"/><circle cx="17" cy="17" r="3.4"/></svg></div>
+        <h3>8 стилей значков</h3>
+        <p>Обычные, тёмные, тонированные, чёрно-белые, стеклянные в духе iOS 26, неон, градиент и «Аврора» — переключаются за секунду.</p>
+        <div class="style-strip" aria-hidden="true"><i class="st st-1"></i><i class="st st-2"></i><i class="st st-3"></i><i class="st st-4"></i><i class="st st-5"></i><i class="st st-6"></i><i class="st st-7"></i><i class="st st-8"></i></div>
+        <a class="more" href="#styles">Попробовать стили →</a>
+      </article>
+
+      <article class="fcard c3 reveal" style="--d:.06s">
+        <div class="ico" style="color:var(--blue)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 12h3M11 12h9M4 17h11M19 17h1"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="17" r="2"/></svg></div>
+        <h3>35 настроек</h3>
+        <p>Сетка 3–5 колонок и 4–6 рядов, 3 формы и 5 размеров значков, прозрачность 60–100 %, подписи, док, акцентный цвет и шесть скоростей анимаций.</p>
+        <div class="mini-tags" aria-hidden="true"><span>сетка</span><span>прозрачность</span><span>подписи</span><span>док</span><span>акцент</span><span>анимации</span></div>
+      </article>
+
+      <article class="fcard c2 reveal">
+        <div class="ico" style="color:var(--violet)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2.5"/><rect x="13" y="3" width="8" height="4" rx="2"/><rect x="13" y="9" width="8" height="12" rx="2.5"/><rect x="3" y="13" width="8" height="8" rx="2.5"/></svg></div>
+        <h3>Пункт управления и Центр уведомлений</h3>
+        <p>Свайп из правого верхнего угла открывает плитки, громкость и яркость. Из левого — уведомления.</p>
+      </article>
+
+      <article class="fcard c2 reveal" style="--d:.06s">
+        <div class="ico" style="color:var(--gold)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg></div>
+        <h3>Папки, док и библиотека</h3>
+        <p>Перетащи значок на значок — получится папка. Док из матового стекла, библиотека с поиском и категориями.</p>
+      </article>
+
+      <article class="fcard c2 reveal" style="--d:.12s">
+        <div class="ico" style="color:var(--pink)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.7 4.7 1.8-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8Z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9Z"/></svg></div>
+        <h3>Плавные анимации</h3>
+        <p>Пружинные перестановки, размытие страниц, наклон значков и отклик на каждое касание.</p>
+      </article>
+
+      <article class="fcard c3 reveal">
+        <div class="ico" style="color:var(--mint)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="8.5" cy="10" r="1.5"/><path d="M21 16l-5-5-8 8"/></svg></div>
+        <h3>14 обоев и своё фото</h3>
+        <p>Готовые градиентные обои или картинка из галереи. Параллакс и наклон — по желанию.</p>
+        <div class="wp-strip" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </article>
+
+      <article class="fcard c3 reveal" style="--d:.06s">
+        <div class="ico" style="color:var(--gold)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7Z"/></svg></div>
+        <h3>Автозапуск и значки уведомлений</h3>
+        <p>Air открывается сразу после перезагрузки, а красные бейджи показывают число уведомлений. Для Honor и EMUI — отдельная кнопка автозапуска.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="styles">
+  <div class="wrap styles-grid">
+    <div class="styles-copy reveal">
+      <span class="eyebrow">Стили значков</span>
+      <h2>Восемь характеров — один тап</h2>
+      <p class="sec-lead">Нажми на стиль и посмотри, как меняется значок. Настоящие значки приложений перекрашиваются так же — за пару секунд, без перезагрузки.</p>
+      <div class="style-list" role="group" aria-label="Выбор стиля значков">
+        <button class="style-btn" type="button" data-style="standard" aria-pressed="false">Обычные</button>
+        <button class="style-btn" type="button" data-style="dark" aria-pressed="false">Тёмные</button>
+        <button class="style-btn" type="button" data-style="tinted" aria-pressed="false">Тонированные</button>
+        <button class="style-btn" type="button" data-style="mono" aria-pressed="false">Чёрно-белые</button>
+        <button class="style-btn" type="button" data-style="liquid" aria-pressed="false">Стеклянные</button>
+        <button class="style-btn" type="button" data-style="neon" aria-pressed="false">Неон</button>
+        <button class="style-btn" type="button" data-style="gradient" aria-pressed="false">Градиент</button>
+        <button class="style-btn" type="button" data-style="aurora" aria-pressed="true">Аврора</button>
+      </div>
+      <p class="style-note">Ещё можно выбрать форму — скруглённую, круглую или скруглённый квадрат — и размер от крошечного до гигантского.</p>
+    </div>
+    <div class="style-demo reveal" id="styleDemo" data-style="aurora" style="--d:.1s">
+      <div class="demo-tile" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="demo-caption">
+        <strong id="styleName">Аврора</strong>
+        <span id="styleNote">Бирюзово-сиреневый перелив и светящаяся кромка.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="screens">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Скриншоты</span>
+      <h2>Как это выглядит на телефоне</h2>
+      <p>Настоящие экраны Air 12.0.3: стиль «Аврора», классические значки, выбор иконки приложения, Пункт управления и обои.</p>
+    </div>
+    <div class="shots">
+      <figure class="shot-card reveal">
+        <div class="shot-frame"><img src="img/aurora.jpg" width="600" height="1300" alt="Стиль «Аврора» на домашнем экране Air" loading="lazy"></div>
+        <figcaption>Стиль «Аврора»</figcaption>
+      </figure>
+      <figure class="shot-card reveal" style="--d:.05s">
+        <div class="shot-frame"><img src="img/home-color.jpg" width="600" height="1300" alt="Домашний экран Air с классическими значками и подписями" loading="lazy"></div>
+        <figcaption>Обычные значки</figcaption>
+      </figure>
+      <figure class="shot-card reveal" style="--d:.1s">
+        <div class="shot-frame"><img src="img/home-mono.jpg" width="600" height="1300" alt="Домашний экран Air в чёрно-белом стиле" loading="lazy"></div>
+        <figcaption>Чёрно-белые</figcaption>
+      </figure>
+      <figure class="shot-card reveal" style="--d:.05s">
+        <div class="shot-frame"><img src="img/icon-picker.jpg" width="600" height="1300" alt="Меню «Иконка приложения»: пять вариантов иконки Air" loading="lazy"></div>
+        <figcaption>Иконка приложения</figcaption>
+      </figure>
+      <figure class="shot-card reveal" style="--d:.1s">
+        <div class="shot-frame"><img src="img/control-center.jpg" width="600" height="1300" alt="Пункт управления Air" loading="lazy"></div>
+        <figcaption>Пункт управления</figcaption>
+      </figure>
+      <figure class="shot-card reveal" style="--d:.15s">
+        <div class="shot-frame"><img src="img/wallpapers-picker.jpg" width="600" height="1300" alt="Выбор обоев в Air: четырнадцать вариантов и своё фото" loading="lazy"></div>
+        <figcaption>Обои</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="download">
+  <div class="wrap">
+    <div class="dl-card reveal">
+      <div class="dl-info">
+        <span class="eyebrow">Скачать</span>
+        <h2>Air 12.0.3</h2>
+        <p class="sec-lead">Один APK на 245 КБ. Без магазина, аккаунта и рекламы — просто установи и выбери Air домашним экраном.</p>
+        <dl class="spec">
+          <div><dt>Версия</dt><dd>12.0.3 · 19.12.2026</dd></div>
+          <div><dt>Размер</dt><dd>245 КБ · 250 844 байта</dd></div>
+          <div><dt>Система</dt><dd>Android 7.0 и новее</dd></div>
+          <div><dt>Права</dt><dd>без root · без рекламы</dd></div>
+          <div class="wide"><dt>SHA-256</dt><dd><code id="sha">c286f48814d49e044616918ca371ba724b6a0992b0c598b288b9bcb042223311</code><button class="copy-btn" type="button" id="copyHash">Скопировать</button></dd></div>
+        </dl>
+      </div>
+      <div class="dl-actions">
+        <a class="btn btn-primary btn-lg btn-dl" href="downloads/air-launcher.apk" download>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+          Скачать APK · 245 КБ
+        </a>
+        <a class="btn btn-ghost" href="#install">Как установить</a>
+        <p class="dl-hint">Release-сборка. Обновления ставятся поверх — раскладка и настройки сохраняются.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="install">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Установка</span>
+      <h2>Три шага — и готово</h2>
+    </div>
+    <ol class="steps">
+      <li class="step reveal">
+        <span class="step-n">01</span>
+        <h3>Скачай и открой APK</h3>
+        <p>Нажми «Скачать APK» и открой файл на телефоне. Если Android спросит — разреши установку из этого источника.</p>
+      </li>
+      <li class="step reveal" style="--d:.07s">
+        <span class="step-n">02</span>
+        <h3>Выбери Air домашним экраном</h3>
+        <p>Запусти Air и нажми «Сделать домашним экраном». Кнопка «Сменить лаунчер по умолчанию» в настройках вернёт всё как было.</p>
+      </li>
+      <li class="step reveal" style="--d:.14s">
+        <span class="step-n">03</span>
+        <h3>Настрой под себя</h3>
+        <p>Стиль значков, обои, своя иконка Air, сетка, док и подписи — всё в одном разделе «Настройки».</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Вопросы</span>
+      <h2>Частые вопросы</h2>
+    </div>
+    <div class="faq reveal">
+      <details>
+        <summary>Air безопасен? Нужен ли root?</summary>
+        <div class="faq-body"><p>Нет, root не нужен. Это обычный APK: он ставится как приложение и работает как домашний экран, не трогая прошивку и системные разделы.</p></div>
+      </details>
+      <details>
+        <summary>На каких версиях Android работает?</summary>
+        <div class="faq-body"><p>Android 7.0 и новее. Air проверен на Honor 9X, но подойдёт почти любой телефон — вес APK всего 245 КБ.</p></div>
+      </details>
+      <details>
+        <summary>Как вернуть стандартный рабочий стол?</summary>
+        <div class="faq-body"><p>В настройках Air выбери «Сменить лаунчер по умолчанию» — откроется системный выбор домашнего экрана. Или удали Air как обычное приложение.</p></div>
+      </details>
+      <details>
+        <summary>Что нового в 12.0.3?</summary>
+        <div class="faq-body"><p>Смена иконки Air прямо в настройках (5 вариантов), 35 пунктов настроек, 8 стилей значков включая «Аврору», 14 обоев, автозапуск после перезагрузки, прокручиваемые списки и исправленные диалоги.</p></div>
+      </details>
+      <details>
+        <summary>Как обновлять Air?</summary>
+        <div class="faq-body"><p>Скачай новый APK на этой странице и установи поверх старого: версия обновится, а настройки и раскладка значков сохранятся.</p></div>
+      </details>
+      <details>
+        <summary>Air связан с Apple?</summary>
+        <div class="faq-body"><p>Нет, Air — независимый лаунчер. iOS и iPhone — товарные знаки Apple Inc.; Air повторяет привычные принципы оформления и использует собственные обои и системный шрифт Android.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="#top" aria-label="Air — наверх"><span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Air</span></a>
+      <nav class="foot-links" aria-label="Ссылки в подвале">
+        <a href="#features">Возможности</a>
+        <a href="#styles">Стили</a>
+        <a href="#screens">Скриншоты</a>
+        <a href="#download">Скачать</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+    </div>
+    <p class="legal">Air — независимый лаунчер для Android. Не связан с Apple. iOS и iPhone — товарные знаки Apple Inc. Версия 12.0.3, release-сборка. © <span id="year">2026</span> Air.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+</body>
+</html>
