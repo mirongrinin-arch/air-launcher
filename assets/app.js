@@ -279,6 +279,20 @@
     spy();
   }
 
+  /* ---------- копирование номера для MAX ---------- */
+  var phoneBtn = document.getElementById('copyPhone');
+  if (phoneBtn) {
+    phoneBtn.addEventListener('click', function () {
+      var num = phoneBtn.getAttribute('data-phone') || '+79771580607';
+      var done = function () { showToast('Номер скопирован: +7 977 158-06-07'); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(num).then(done, function () { fallbackCopy(num, done); });
+      } else {
+        fallbackCopy(num, done);
+      }
+    });
+  }
+
   /* ---------- год в подвале ---------- */
   var yearEl = document.getElementById('year');
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
