@@ -1,0 +1,123 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Помощь — установка и возврат лаунчера Air</title>
+<meta name="description" content="Как установить Air, сделать его домашним экраном и включить автозапуск после перезагрузки, сменить иконку приложения, вернуть заводской лаунчер и что делать, если APK не открывается.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="index.html"><span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Air</a>
+  <nav class="nav-links" aria-label="Разделы">
+    <a href="index.html">Главная</a>
+    <a href="features.html">Возможности</a>
+    <a href="download.html">Скачать</a>
+    <a href="help.html" class="is-active">Помощь</a>
+  </nav>
+  <a class="nav-cta" href="downloads/air-launcher.apk" download>Скачать APK</a>
+</header>
+
+<main>
+  <section class="page-head">
+    <div class="wrap">
+      <div class="crumb"><a href="index.html">Главная</a><span>/</span>Помощь</div>
+      <h1>Коротко о главном</h1>
+      <p>Установка, возврат к заводскому лаунчеру и ответы на частые вопросы.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="faq">
+        <details class="reveal" open>
+          <summary>Как установить Air?</summary>
+          <p>Скачай <a href="downloads/air-launcher.apk" download>air-launcher.apk</a>, открой файл и разреши установку из неизвестных источников. После установки нажми «Домой» — Android предложит выбрать лаунчер. Выбери Air и «Всегда».</p>
+        </details>
+        <details class="reveal" open>
+          <summary>Как сделать, чтобы после перезагрузки открывался Air, а не обычный рабочий стол?</summary>
+          <p>В Air открой «Настройки → Сделать Air домашним экраном» и подтверди выбор (на Android 10+ появится системный запрос). Если Air уже выбран домашним экраном, строка будет помечена «Air — домашний экран ✓».</p>
+          <p>Затем убедись, что в настройках включён «Автозапуск после перезагрузки». На Honor/EMUI дополнительно открой «Настройки → Автозапуск Honor / EMUI» и разреши Air автозапуск вручную, а также сними ограничение питания. После этого при включении телефона Air поднимается сам — в 12.0 за это отвечает приёмник BOOT_COMPLETED и системная роль домашнего экрана.</p>
+        </details>
+        <details class="reveal">
+          <summary>Как поменять иконку самого приложения Air?</summary>
+          <p>«Настройки → Иконка приложения» — там пять вариантов: Новогодняя, Классическая, Ночная, Мятная и Закатная. Выбираешь плитку — иконка меняется сразу, без переустановки; на рабочем столе другой лаунчер может обновить ярлык через несколько секунд.</p>
+        </details>
+        <details class="reveal">
+          <summary>Почему лаунчер работает плавнее или медленнее?</summary>
+          <p>В 12.0 значки рисуются в три потока, размытие уходящих страниц считается в фоне, а наклон обновляется не чаще раза в кадр. Если телефон всё равно тормозит, в настройках можно выключить «Размытие страниц», выбрать скорость анимаций «Быстрые» или «Без анимаций», уменьшить размер значков и отключить док.</p>
+        </details>
+        <details class="reveal">
+          <summary>Почему Android пишет «неизвестный источник»?</summary>
+          <p>APK распространяется напрямую, без магазина приложений. Android поэтому просит разово разрешить установку — это стандартное поведение для любого файла не из Play. Разрешение даётся конкретному приложению (браузеру или проводнику), а не системе целиком.</p>
+        </details>
+        <details class="reveal">
+          <summary>Это безопасно?</summary>
+          <p>Air — обычное приложение, которое рисует домашний экран. Оно не просит интернет, не содержит рекламы и не отправляет данные. В настройках лаунчера есть только доступ к уведомлениям — и то по желанию, для красных бейджей.</p>
+        </details>
+        <details class="reveal">
+          <summary>Нужен root?</summary>
+          <p>Нет. Лаунчер работает как обычное приложение и выбирается домашним экраном в настройках Android. Root понадобился бы только для подмены системной шторки, но её Air и не трогает.</p>
+        </details>
+        <details class="reveal">
+          <summary>Он заменит шторку уведомлений?</summary>
+          <p>Нет. Системная шторка остаётся как есть. Пункт управления — отдельный оверлей (свайп сверху справа), а Центр уведомлений — отдельный оверлей лаунчера (свайп сверху слева), который показывает уведомления, если разрешён доступ к ним.</p>
+        </details>
+        <details class="reveal">
+          <summary>Как вернуть заводской лаунчер?</summary>
+          <p>Настройки → Приложения → Приложения по умолчанию → Главный экран и выбери системный лаунчер. На разных прошивках путь немного отличается: на Samsung — «Приложения по умолчанию», на Xiaomi — «Главный экран», на Honor — «Домашний экран».</p>
+        </details>
+        <details class="reveal">
+          <summary>APK не открывается или пишет «приложение не установлено»</summary>
+          <p>Проверь, что файл скачался полностью (0,24 МБ) и что в настройках разрешена установка для приложения, из которого открываешь файл. Если раньше стояла другая подпись — удали старую версию и поставь заново.</p>
+        </details>
+        <details class="reveal">
+          <summary>Как обновляться?</summary>
+          <p>Скачай новый APK и установи поверх: данные лаунчера — раскладка, папки, обои — сохраняются. Версия и SHA-256 файла указаны на странице <a href="download.html">«Скачать»</a>.</p>
+        </details>
+        <details class="reveal">
+          <summary>Есть ли реклама или подписка?</summary>
+          <p>Нет. Лаунчер не показывает рекламу, не просит аккаунт и не имеет платных функций. Один APK, одна установка.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="dl-card reveal">
+        <div>
+          <span class="eyebrow">Готово к установке</span>
+          <h2>Air 12.0</h2>
+          <p>0,24 МБ, Android 7.0+, без root. Если что-то пойдёт не так — вернуть системный лаунчер можно в настройках телефона.</p>
+        </div>
+        <div class="dl-actions">
+          <a class="btn btn-primary btn-lg" href="downloads/air-launcher.apk" download>Скачать APK · 0,24 МБ</a>
+          <a class="btn btn-ghost" href="features.html">Посмотреть возможности</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="index.html"><span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Air</a>
+      <nav class="foot-links" aria-label="Ссылки в подвале">
+        <a href="features.html">Возможности</a>
+        <a href="download.html">Скачать</a>
+        <a href="help.html">Помощь</a>
+      </nav>
+    </div>
+    <p class="legal">Air — независимый лаунчер для Android. Не связан с Apple. iOS и iPhone — товарные знаки Apple Inc. Версия 12.0, release-сборка.</p>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
+

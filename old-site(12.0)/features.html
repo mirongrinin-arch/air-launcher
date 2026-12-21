@@ -1,0 +1,230 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Возможности Air — сетка, папки, Пункт управления</title>
+<meta name="description" content="Что умеет лаунчер Air: сетка и док как в iOS, папки перетаскиванием, библиотека приложений, Пункт управления, Центр уведомлений, восемь стилей значков, пять иконок приложения, 35 настроек и пружинные анимации.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="index.html"><span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Air</a>
+  <nav class="nav-links" aria-label="Разделы">
+    <a href="index.html">Главная</a>
+    <a href="features.html" class="is-active">Возможности</a>
+    <a href="download.html">Скачать</a>
+    <a href="help.html">Помощь</a>
+  </nav>
+  <a class="nav-cta" href="downloads/air-launcher.apk" download>Скачать APK</a>
+</header>
+
+<main>
+  <section class="page-head">
+    <div class="wrap">
+      <div class="crumb"><a href="index.html">Главная</a><span>/</span>Возможности</div>
+      <h1>Всё, за что любят iOS</h1>
+      <p>Двенадцать возможностей, которые делают Android похожим на iPhone — и при этом остаются обычным приложением без root.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="row reveal">
+        <div>
+          <span class="eyebrow">Домашний экран</span>
+          <h3>Сетка, док и «squircle»</h3>
+          <p>4–5 колонок, 4–6 рядов, три формы значков (скруглённые, круглые, скруглённый квадрат) и три размера. Адаптивные значки Android растягиваются на весь квадрат, старые — ложатся на аккуратную подложку.</p>
+          <p>Внизу — док из матового стекла на четыре приложения: обои под ним размываются, как в iOS. Прозрачность, скругление и видимость дока настраиваются.</p>
+        </div>
+        <div class="row-media">
+          <div class="phone">
+            <div class="phone-screen"><img src="img/home-color.jpg" width="600" height="1300" alt="Домашний экран Air: сетка значков и док"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row reveal">
+        <div>
+          <span class="eyebrow">Пункт управления · с 9.0</span>
+          <h3>Пункт управления</h3>
+          <p>Свайп из правого верхнего угла открывает матовую панель: Wi-Fi, Bluetooth, звук, экран, настройки и батарея. Плитки ведут в системные панели Android.</p>
+          <p>Внизу — реальные ползунки громкости и яркости. Панель закрывается тапом по фону и не мешает уведомлениям.</p>
+          <p><b>В 9.1:</b> плитки «Фонарик», «Поворот экрана» и «Не беспокоить», группировка уведомлений и «Очистить всё».</p>
+        </div>
+        <div class="row-media">
+          <div class="phone">
+            <div class="phone-screen"><img src="img/control-center.jpg" width="600" height="1300" alt="Пункт управления Air с плитками и ползунком громкости"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row reveal">
+        <div>
+          <span class="eyebrow">Папки и библиотека</span>
+          <h3>Порядок без проводов</h3>
+          <p>Брось значок на значок — получится папка с названием по категории. Значки можно вытащить обратно, папку — переименовать.</p>
+          <p>Последняя страница — библиотека приложений: категории, поиск и алфавитный список. Док на ней прячется, как в iOS.</p>
+        </div>
+        <div class="row-media">
+          <div class="phone">
+            <div class="phone-screen"><img src="img/settings.jpg" width="600" height="1300" alt="Настройки лаунчера Air"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Внешний вид</span>
+        <h2>Под себя за пару тапов</h2>
+        <p>Переключи и посмотри, как меняется домашний экран.</p>
+      </div>
+      <div class="looks">
+        <div class="looks-phone reveal">
+          <div class="phone">
+            <div class="phone-screen" id="looksScreen">
+              <img class="shot is-on" data-key="color" src="img/home-color.jpg" width="600" height="1300" alt="Домашний экран Air с цветными значками">
+              <img class="shot" data-key="mono" src="img/home-mono.jpg" width="600" height="1300" alt="Домашний экран Air с чёрно-белыми значками">
+              <img class="shot" data-key="wall" src="img/wallpapers.jpg" width="600" height="1300" alt="Экран выбора обоев: восемь градиентов и карточка «Моё фото»">
+              <img class="shot" data-key="settings" src="img/settings.jpg" width="600" height="1300" alt="Настройки лаунчера Air">
+            </div>
+          </div>
+        </div>
+        <div class="reveal">
+          <div class="switch" role="group" aria-label="Что показать">
+            <button type="button" data-key="color" aria-pressed="true"><span class="sw" style="background:linear-gradient(135deg,#2f6bff,#ff2d78)"></span>Цветные</button>
+            <button type="button" data-key="mono" aria-pressed="false"><span class="sw" style="background:#d9d9e3"></span>Чёрно-белые</button>
+            <button type="button" data-key="wall" aria-pressed="false"><span class="sw" style="background:linear-gradient(135deg,#ffd60a,#ff7a00)"></span>Обои</button>
+            <button type="button" data-key="settings" aria-pressed="false"><span class="sw" style="background:#1f1f2b"></span>Настройки</button>
+          </div>
+          <h2 style="margin:0;font-size:clamp(24px,3vw,34px);letter-spacing:-.03em">Цвет, ч/б и свои обои</h2>
+          <p class="caption">Значки перекрашиваются целой палитрой: обычные, тёмные, тонированные, чёрно-белые, стеклянные iOS 26, неон или градиент. Обои — восемь градиентов или любой кадр из галереи. <b>Всё меняется сразу</b>, без перезапуска.</p>
+          <p class="caption">Подписи можно выключить, значки — сделать компактными или крупными, сетку — растянуть на 4–6 рядов и 4–5 колонок, а в 12.0 ещё выбрать иконку самого Air из пяти вариантов.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Список</span>
+        <h2>Двенадцать пунктов</h2>
+      </div>
+      <div class="grid">
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg></div>
+          <h3>Сетка как в iOS</h3>
+          <p>4–5 колонок, 4–6 рядов, три формы и три размера значков.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="15" width="18" height="5" rx="2.5"/><rect x="6" y="16.5" width="4" height="2" rx="1"/><rect x="11" y="16.5" width="4" height="2" rx="1"/></svg></div>
+          <h3>Док из матового стекла</h3>
+          <p>Четыре приложения, размытые обои и плавное появление.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="8" height="8" rx="2"/><rect x="13" y="4" width="8" height="8" rx="2"/><rect x="3" y="14" width="8" height="6" rx="2"/><path d="M14 16h7"/></svg></div>
+          <h3>Библиотека приложений</h3>
+          <p>Категории, поиск и алфавитный список на последней странице.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg></div>
+          <h3>Папки перетаскиванием</h3>
+          <p>Значок на значок — и папка готова. Название по категории.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></div>
+          <h3>Пункт управления</h3>
+          <p>Свайп из правого верхнего угла, плитки, громкость и яркость.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="9" r="5"/><circle cx="17" cy="15" r="4"/><path d="M13 9h7"/></svg></div>
+          <h3>Семь стилей значков</h3>
+          <p>Обычные, тёмные, тонированные, чёрно-белые, стеклянные iOS 26, неон и градиент.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 15l5-4 4 3 4-5 5 6"/><circle cx="8" cy="9" r="1.4"/></svg></div>
+          <h3>Свои обои</h3>
+          <p>Восемь градиентов или фото из галереи, параллакс.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 12h4M12 12h8M4 17h12M20 17h0"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="17" r="2"/></svg></div>
+          <h3>Акцент и стекло</h3>
+          <p>Шесть акцентных цветов, прозрачность дока 10–80 % и скругление плашки.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5"/><path d="M8 8h4M8 8v4M16 16h-4M16 16v-4"/></svg></div>
+          <h3>Иконка Air на выбор</h3>
+          <p>Пять вариантов: Новогодняя, Классическая, Ночная, Мятная, Закатная. Меняется в настройках без переустановки.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="4"/><path d="M7 9h10M7 13h6M7 17h8"/></svg></div>
+          <h3>35 пунктов настроек</h3>
+          <p>Иконка, стиль, форма, размер, колонки, ряды, док, точки страниц, акцент, анимации, размытие, обои и бэкап.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 16c3-8 6-8 9 0s6 8 9 0"/><circle cx="12" cy="12" r="1.5"/></svg></div>
+          <h3>Пружинные анимации</h3>
+          <p>Значки всплывают с отскоком, капсула страниц едет плавно, слои открываются с пружиной. Три скорости — от плавной до «без анимаций».</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3v8l5 3"/><circle cx="12" cy="12" r="9"/></svg></div>
+          <h3>Автозапуск после перезагрузки</h3>
+          <p>Air открывается сразу вместо обычного рабочего стола. Размытие страниц — в фоне, значки рисуются в три потока, наклон обновляется раз в кадр.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Сравнение</span>
+        <h2>Чем Air отличается</h2>
+      </div>
+      <div class="table-wrap reveal">
+        <table>
+          <thead><tr><th>Что</th><th>Air</th><th>Системный лаунчер</th></tr></thead>
+          <tbody>
+            <tr><td>Внешний вид</td><td class="yes"><b>iOS-стиль</b></td><td class="no">зависит от прошивки</td></tr>
+            <tr><td>Стили значков</td><td class="yes"><b>8 стилей + палитра</b></td><td class="no">1–2</td></tr>
+            <tr><td>Иконка лаунчера</td><td class="yes"><b>5 вариантов в настройках</b></td><td class="no">нет</td></tr>
+            <tr><td>Настройки внешнего вида</td><td class="yes"><b>35 пунктов</b></td><td class="no">1–2</td></tr>
+            <tr><td>Анимации</td><td class="yes"><b>пружинные, 3 скорости</b></td><td class="no">стандартные</td></tr>
+            <tr><td>Док и папки</td><td class="yes"><b>есть</b></td><td class="no">частично</td></tr>
+            <tr><td>Библиотека приложений</td><td class="yes"><b>есть</b></td><td class="no">нет</td></tr>
+            <tr><td>Пункт управления</td><td class="yes"><b>есть</b></td><td class="no">шторка уведомлений</td></tr>
+            <tr><td>Автозапуск после перезагрузки</td><td class="yes"><b>есть</b></td><td class="no">—</td></tr>
+            <tr><td>Реклама и подписки</td><td class="yes"><b>нет</b></td><td class="no">нет</td></tr>
+            <tr><td>Вес</td><td class="yes"><b>0,24 МБ</b></td><td class="no">часть системы</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="text-align:center;margin:34px 0 0"><a class="btn btn-primary btn-lg" href="download.html">Скачать Air 12.0</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="index.html"><span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Air</a>
+      <nav class="foot-links" aria-label="Ссылки в подвале">
+        <a href="features.html">Возможности</a>
+        <a href="download.html">Скачать</a>
+        <a href="help.html">Помощь</a>
+      </nav>
+    </div>
+    <p class="legal">Air — независимый лаунчер для Android. Не связан с Apple. iOS и iPhone — товарные знаки Apple Inc. Версия 12.0, release-сборка.</p>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
+
